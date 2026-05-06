@@ -1,0 +1,10 @@
+{
+  "C_Cpp.default.configurationProvider": "platformio.platformio-ide",
+  "C_Cpp.default.compileCommands": "${workspaceFolder}/compile_commands.json",
+  "C_Cpp.errorSquiggles": "enabled",
+  "clangd.enable": false,
+  "files.associations": {
+    "*.ino": "cpp",
+    "*.pde": "cpp"
+  }
+}

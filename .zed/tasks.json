@@ -1,0 +1,45 @@
+[
+	{
+		"label": "PIO: Build",
+		"command": "pio run",
+		"use_new_terminal": false,
+		"allow_concurrent_runs": false,
+		"reveal": "always",
+	},
+	{
+			"label": "PIO: Upload",
+			"command": "pio",
+			"args": [
+				"run",
+				"--target",
+				"upload",
+				"--target",
+				"monitor"
+			],
+			"use_new_terminal": true,
+			"allow_concurrent_runs": false,
+			"reveal": "always"
+		},
+	{
+		"label": "PIO: Serial Monitor",
+		"command": "pio device monitor",
+		"use_new_terminal": true,
+		"allow_concurrent_runs": false,
+		"reveal": "always",
+	},
+	{
+		"label": "Python: Install Requirements",
+		"command": ".venv/bin/python",
+		"args": [
+			"-m",
+			"pip",
+			"install",
+			"-r",
+			"requirements.txt"
+		],
+		"cwd": "$ZED_WORKTREE_ROOT",
+		"use_new_terminal": false,
+		"allow_concurrent_runs": false,
+		"reveal": "always",
+	},
+]

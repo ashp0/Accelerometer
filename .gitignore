@@ -1,0 +1,17 @@
+.DS_Store
+.cache/
+.pio/
+.venv/
+__pycache__/
+*.py[cod]
+/src/wifi_secrets.h
+
+# PlatformIO and tooling
+compile_commands.json
+
+# Xcode generated/user-local state
+DerivedData/
+build/
+*.xcuserstate
+xcuserdata/
+*.xcworkspace/xcuserdata/
